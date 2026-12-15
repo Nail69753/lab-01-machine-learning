@@ -1,0 +1,20 @@
+{
+    "model": "FashionMNIST Baseline CNN",
+    "device": "CPU",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "logical_cpus": 12,
+    "pytorch_version": "2.3.1+cpu",
+    "threads": 1,
+    "batch_size": 1,
+    "seed": 42,
+    "warmup": 10,
+    "repetitions": 100,
+    "cold_start_ms": 4.028799943625927,
+    "mean_ms": 0.7640529843047261,
+    "p50_ms": 0.7561501115560532,
+    "p95_ms": 0.7974897976964712,
+    "p99_ms": 1.0265097813680768,
+    "std_ms": 0.04908955539766783,
+    "throughput_images_per_second": 1308.8097560537392
+}
