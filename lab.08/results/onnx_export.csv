@@ -1,0 +1,2 @@
+max_absolute_error,validation_passed,pytorch_latency_ms,onnx_latency_ms,onnx_size_mb
+1.9073486328125e-05,True,0.7755235000513494,0.19469449995085597,3.1470746994018555

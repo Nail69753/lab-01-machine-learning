@@ -1,0 +1,2 @@
+model,accuracy_percent,size_mb,latency_ms,backend,calibration_images
+static_quantization,90.97,0.8015155792236328,0.5439629999455065,fbgemm,500
